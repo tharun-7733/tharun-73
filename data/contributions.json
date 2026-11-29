@@ -2,41 +2,6 @@
  "user": "tharun-7733",
  "days": [
   {
-   "date": "2025-11-23",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-24",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-25",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-26",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-27",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-28",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-11-29",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-11-30",
    "level": 0,
    "count": 0
@@ -1853,14 +1818,19 @@
   },
   {
    "date": "2026-11-28",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-11-29",
    "level": 0,
    "count": 0
   }
  ],
  "stats": {
-  "total": 916,
-  "current_streak": 56,
-  "longest_streak": 56,
+  "total": 917,
+  "current_streak": 57,
+  "longest_streak": 57,
   "best_day": {
    "date": "2026-06-13",
    "count": 50
@@ -1878,7 +1848,7 @@
    "2026-08": 88,
    "2026-09": 60,
    "2026-10": 124,
-   "2026-11": 71
+   "2026-11": 72
   }
  }
 }
